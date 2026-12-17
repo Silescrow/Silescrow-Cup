@@ -6,6 +6,8 @@ Browser-Fußballspiel 11 gegen 11 – du steuerst alle Feldspieler. Hier liegen 
 
 **Online spielen:** https://silescrow.github.io/SilescrowCupGithub/
 
+**PC-Fassung (Windows-Installer, gleiche Version):** https://github.com/Silescrow/SilescrowCupGithub/releases/latest – Tastatur, Maus und Xbox-Controller.
+
 Gleiche 10 Ordner bei allen Spielen von Silescrow – leere Ordner enthalten nur eine LIESMICH.md.
 
 | Ordner | Inhalt |
@@ -19,7 +21,7 @@ Gleiche 10 Ordner bei allen Spielen von Silescrow – leere Ordner enthalten nur
 | `07. Musik` | Musik für Ladebildschirm und Hauptmenü |
 | `08. Geräusche und Stimmen` | Stadion- und Tor-Geräusche, `Kommentator/` (Sätze B01-02 = Block 1, Satz 2; `Halle Kommentatorin/`) |
 | `09. Alt und Reserve` | `Musik alt/`, `Figurenblätter verworfen/` |
-| `10. Alle Versionen` | nur die neueste Version (`SILESCROW CUP V3.57`); jede neue Version kommt dazu |
+| `10. Alle Versionen` | nur die neueste Version (`SILESCROW CUP V1.0`); jede neue Version kommt dazu |
 
 Zum Spielen reicht die Datei in `10. Alle Versionen` – alle Bilder und Töne sind dort eingebaut.
 
