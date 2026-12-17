@@ -6,17 +6,19 @@ Browser-Fußballspiel 11 gegen 11 – du steuerst alle Feldspieler. Hier liegen 
 
 **Online spielen:** https://silescrow.github.io/SilescrowCupGithub/
 
+Gleiche 10 Ordner bei allen Spielen von Silescrow – leere Ordner enthalten nur eine LIESMICH.md.
+
 | Ordner | Inhalt |
 |---|---|
-| `01. Ladebildschirm` | Hintergrund, Logo und Spielerfigur des Ladebildschirms |
-| `02. Hauptmenü Spielerkarten` | 497 Kartenbilder: `01. Gold` (16), `02. Silber` (36), `03. Bronze` (64), `04. Standard` (381) |
-| `03. Spielfiguren` | `Spieler/<Name>/` mit `vorne`, `seitlich`, `hinten` für alle 497 Spieler, dazu 4 Zuschauer; `Schiedsrichter` |
-| `04. Figurenblätter` | Gemini-Bilder: `01. Durchgänge`, `02. Vorlagen`, `03. Verworfen` |
-| `05. Musik` | Musik für Ladebildschirm und Hauptmenü; ältere Lieder in `Alt/` |
-| `06. Geräusche` | Stadion- und Tor-Geräusche (`Stadion …`, `Tor …`) |
-| `07. Kommentator` | 667 Kommentator-Sätze (B01-02 = Block 1, Satz 2); `Halle Kommentatorin` mit 388 Sätzen der Hallen-Kommentatorin |
-| `08. Texte` | Satzlisten (Kommentator, Kommentatorin Halle, Trainer, Presse) und `Spielerliste.json` (alle 497 Spieler) |
-| `09. Grafiken` | Rasen-, Stadion- und Hall-of-Fame-Bilder; `App/` mit Icons, `manifest.webmanifest` und `sw.js` für die installierte App |
+| `01. Hauptmenü und App` | Cover, `Ladebildschirm/` (Hintergrund, Logo, Spielerfigur), `App/` (Icons, Manifest, sw.js) |
+| `02. Spielplan und Texte` | Satzlisten (Kommentator, Kommentatorin Halle, Trainer, Presse), `Spielerliste.json` |
+| `03. 3D Modelle` | noch leer |
+| `04. Figuren` | `Spielerkarten/` (`01. Gold`, `02. Silber`, `03. Bronze`, `04. Standard`), `Spielfiguren/` (je Spieler vorne, seitlich, hinten), `Figurenblätter/` (Durchgänge, Vorlagen) |
+| `05. Bilder und Grafiken` | Stadion, Rasen-Texturen, Shop-Banner, Pack-Folie |
+| `06. Icons und Symbole` | Hall-of-Fame-Krone und -Symbol, Controller-Symbol |
+| `07. Musik` | Musik für Ladebildschirm und Hauptmenü |
+| `08. Geräusche und Stimmen` | Stadion- und Tor-Geräusche, `Kommentator/` (Sätze B01-02 = Block 1, Satz 2; `Halle Kommentatorin/`) |
+| `09. Alt und Reserve` | `Musik alt/`, `Figurenblätter verworfen/` |
 | `10. Alle Versionen` | nur die neueste Version (`SILESCROW CUP V3.57`); jede neue Version kommt dazu |
 
 Zum Spielen reicht die Datei in `10. Alle Versionen` – alle Bilder und Töne sind dort eingebaut.
