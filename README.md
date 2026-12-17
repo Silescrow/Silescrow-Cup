@@ -1,5 +1,7 @@
 # SILESCROW CUP
 
+> **Für Claude (beide Accounts):** Regeln, Entwicklungsstand und „Zuletzt gemacht“ stehen in [WICHTIG.md](WICHTIG.md) – vor jeder Arbeit lesen, danach ergänzen.
+
 Browser-Fußballspiel 11 gegen 11 – du steuerst alle Feldspieler. Hier liegen alle Dateien, die das Spiel benutzt, und die neueste Spielversion.
 
 **Online spielen:** https://silescrow.github.io/SilescrowCupGithub/
