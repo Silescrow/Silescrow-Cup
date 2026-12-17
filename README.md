@@ -21,10 +21,14 @@ Gleiche 10 Ordner bei allen Spielen von Silescrow – leere Ordner enthalten nur
 | `07. Musik` | Musik für Ladebildschirm und Hauptmenü |
 | `08. Geräusche und Stimmen` | Stadion- und Tor-Geräusche, `Kommentator/` (Sätze B01-02 = Block 1, Satz 2; `Halle Kommentatorin/`) |
 | `09. Alt und Reserve` | `Musik alt/`, `Figurenblätter verworfen/` |
-| `10. Alle Versionen` | nur die neueste Version (`SILESCROW CUP V1.0`); jede neue Version kommt dazu |
+| `10. Alle Versionen` | nur die neueste Version (`SILESCROW CUP V1.0`); bei jedem Update die neue Version hochladen und die vorige löschen |
 
 Zum Spielen reicht die Datei in `10. Alle Versionen` – alle Bilder und Töne sind dort eingebaut.
 
 ## Versionsnummern
 
 Alle alten Versionen wurden neu durchnummeriert: `V1.00`, `V1.01` … `V1.99`, `V2.00` … Die frühere Nummer V11.47 heißt jetzt `V2.02`.
+
+## Stand
+
+Aktuell: **V1.0** (neue Zählung seit 17.12.2026, danach +0.1) – Xbox-Controller, PC-Fassung (Windows-Installer baut sich im Spiel-Repo automatisch mit gleicher Version).
